@@ -1,5 +1,8 @@
 # Sky-Path OBBY ☁️
 
+# LINK DO JOGO:
+https://www.roblox.com/pt/games/78215037121999/SkyPath-Obby
+
 Um obby simples feito no Roblox como primeiro projeto funcional.
 
 ## 🎮 Sobre
